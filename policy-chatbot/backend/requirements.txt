@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+llama-index
+llama-index-llms-gemini
+llama-index-embeddings-gemini
+llama-index-vector-stores-supabase
+supabase
+python-dotenv
+pypdf
+docx2txt
+tiktoken
+fastembed
+llama-index-embeddings-fastembed
+chromadb
+llama-index-vector-stores-chroma
+pymupdf

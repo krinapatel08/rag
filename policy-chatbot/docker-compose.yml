@@ -1,0 +1,15 @@
+services:
+  api:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    volumes:
+      - ./backend:/app
+      # Map your specific Windows PDF folder to the container's internal data folder
+      - "C:/Users/krina.patel/Desktop/eval_3/policy-chatbot/backend/data/PDF:/app/data"
+      # Ensure ChromaDB persists in a fresh location
+      - ./backend/chroma_db:/app/chroma_db
